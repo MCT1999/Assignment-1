@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Audio Files">
+      <UniqueIdentifier>{6f567e11-a68f-4538-b2dc-1d5e130eb899}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data Structures">
+      <UniqueIdentifier>{cce943e3-efff-4f46-919e-69609cd0319a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{1827ed91-ca80-4a4d-97bb-2b08e44de72b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Handler Files">
+      <UniqueIdentifier>{736a620e-d189-4a9f-8d85-30ee0d8c4823}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Test Files">
+      <UniqueIdentifier>{495aa677-3e1b-4e23-b5b1-3f219f1f0d62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Tiles">
+      <UniqueIdentifier>{367c0c25-8883-4e48-9085-daef7de83c0d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="myQueue.cpp">
+      <Filter>Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="MyVector.cpp">
+      <Filter>Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="newVector.cpp">
+      <Filter>Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="goBullet.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject.h">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="HandlerPaint.h">
+      <Filter>Handler Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TileReaderHandler.cpp">
+      <Filter>Handler Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InputHandler.h">
+      <Filter>Handler Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageHandler.cpp">
+      <Filter>Handler Files</Filter>
+    </ClCompile>
+    <ClCompile Include="goTarget.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="goChaser.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="myPair.cpp">
+      <Filter>Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="goTower.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="goTowerBullet.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="AudioExample.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionTest.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GEExampleBasic.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OOPexamples.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OOPExamplesFriend.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OOPExamplesSubclasses.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PointerExamples.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
+    <ClCompile Include="goFrog.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="goBoss.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="goHomingBullet.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="goUpgrade.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="tiles.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="tiles2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="audio\snd_bluh.wav">
+      <Filter>Audio Files</Filter>
+    </Media>
+    <Media Include="audio\snd_bump.wav">
+      <Filter>Audio Files</Filter>
+    </Media>
+    <Media Include="audio\snd_egg.wav">
+      <Filter>Audio Files</Filter>
+    </Media>
+    <Media Include="audio\snd_item.wav">
+      <Filter>Audio Files</Filter>
+    </Media>
+    <Media Include="audio\sng_caves.wav">
+      <Filter>Audio Files</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\im_truck_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="resources\im_truck_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="resources\im_truck_3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="resources\im_truck_4.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="resources\im_truck_5.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="resources\0.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\0new.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\1.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\2.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\3.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\4.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\5.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\6.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\7.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\8.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\9.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\10.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\11.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\12.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\13.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\14.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\15.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\16.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\17.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\18.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\19.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\20.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\21.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\22.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+    <Image Include="resources\23.png">
+      <Filter>Resource Files\Tiles</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GamesEngineeringBase.h" />
+  </ItemGroup>
+</Project>
